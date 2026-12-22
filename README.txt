@@ -1,0 +1,3 @@
+BLUERAIN / redesigned static website
+Extract the complete ZIP. Open index.html in Chrome or Edge. All display assets, CSS and JS are local; no build step or server is required.
+Eight distinct pages retained, plus index-2.html compatibility alias. Empty mirror files and duplicated text removed. Content condensed from the supplied BlueRain archive. Three scroll-linked galleries: Home, Salesforce, PEGA. Touch screens use swipe/arrow controls. Reduced-motion mode disables scroll pinning. Contact enquiry opens an email draft; no backend was supplied and no server submission is attempted. Phone, email and map links require appropriate apps or internet. No live deployment performed.
